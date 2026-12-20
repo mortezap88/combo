@@ -1,0 +1,323 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Self-hosted Persian & Latin Web Fonts (served locally from /fonts/, zero external CDN) */
+@font-face {
+  font-family: "Vazirmatn";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fonts/vazirmatn-arabic-400-normal.woff2") format("woff2");
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-088E, U+0890-0891, U+0898-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC;
+}
+
+@font-face {
+  font-family: "Vazirmatn";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/fonts/vazirmatn-arabic-500-normal.woff2") format("woff2");
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-088E, U+0890-0891, U+0898-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC;
+}
+
+@font-face {
+  font-family: "Vazirmatn";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/fonts/vazirmatn-arabic-600-normal.woff2") format("woff2");
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-088E, U+0890-0891, U+0898-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC;
+}
+
+@font-face {
+  font-family: "Vazirmatn";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/fonts/vazirmatn-arabic-700-normal.woff2") format("woff2");
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-088E, U+0890-0891, U+0898-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC;
+}
+
+@font-face {
+  font-family: "Vazirmatn";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fonts/vazirmatn-latin-400-normal.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: "Vazirmatn";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/fonts/vazirmatn-latin-500-normal.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: "Vazirmatn";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/fonts/vazirmatn-latin-600-normal.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: "Vazirmatn";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/fonts/vazirmatn-latin-700-normal.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: "Source Serif 4";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fonts/source-serif-4-latin-400-normal.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Source Serif 4";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/fonts/source-serif-4-latin-600-normal.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Source Serif 4";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/fonts/source-serif-4-latin-700-normal.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "JetBrains Mono";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fonts/jetbrains-mono-latin-400-normal.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "JetBrains Mono";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/fonts/jetbrains-mono-latin-500-normal.woff2") format("woff2");
+}
+
+:root {
+  color-scheme: dark;
+  --matn-chrome: #121212;
+  --matn-canvas: #1a1a1a;
+  --matn-surface: #222222;
+  --matn-surface-hover: #282828;
+  --matn-border: #2e2e2e;
+  --matn-ink: #e8e8e8;
+  --matn-ink-bright: #f4f4f4;
+  --matn-ink-muted: #8c8c8c;
+  --matn-token-bg: #2c2c2c;
+  --matn-token-border: #383838;
+
+  /* Exact three font sizes for the textbook ladder */
+  --matn-fs-lg: clamp(1.5rem, 2.8vw, 1.92rem);   /* Main title (largest) */
+  --matn-fs-md: clamp(1.16rem, 1.8vw, 1.28rem);  /* Mini title (medium) */
+  --matn-fs-sm: 0.98rem;                         /* Main text (smallest) */
+
+  /* Fixed ~1cm horizontal indent step per Left/Right arrow press */
+  --matn-indent-step: 38px;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: var(--matn-canvas);
+  color: var(--matn-ink);
+  font-family: "Vazirmatn", -apple-system, BlinkMacSystemFont, sans-serif;
+  overflow: hidden;
+}
+
+.matn-mono {
+  font-family: "JetBrains Mono", "Vazirmatn", monospace;
+}
+
+.matn-prose {
+  font-family: "Vazirmatn", sans-serif;
+}
+
+.matn-prose-ltr h1,
+.matn-prose-ltr .matn-h1-font {
+  font-family: "Source Serif 4", "Vazirmatn", serif;
+}
+
+/* Exactly three font sizes */
+.matn-fs-lg {
+  font-size: var(--matn-fs-lg);
+  line-height: 1.45;
+  letter-spacing: -0.01em;
+}
+
+.matn-fs-md {
+  font-size: var(--matn-fs-md);
+  line-height: 1.55;
+}
+
+.matn-fs-sm {
+  font-size: var(--matn-fs-sm);
+  line-height: 1.85;
+  letter-spacing: 0.005em;
+}
+
+/* Inline technical term & numeric code chip matching dark matte textbook aesthetic */
+.matn-token {
+  display: inline-block;
+  direction: ltr;
+  unicode-bidi: isolate;
+  font-family: "JetBrains Mono", "Vazirmatn", monospace;
+  font-size: 0.82em;
+  font-weight: 500;
+  line-height: 1.3;
+  padding: 0.08em 0.38em;
+  margin: 0 0.12em;
+  border-radius: 4px;
+  background-color: var(--matn-token-bg);
+  border: 1px solid var(--matn-token-border);
+  color: #f0f0f0;
+  vertical-align: baseline;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Rendered blocks behave like a dead static image: default cursor, no caret, no selection, no hover/focus glow */
+.matn-block-editor {
+  outline: none;
+  border-radius: 4px;
+  cursor: default;
+  caret-color: transparent;
+  user-select: none;
+  -webkit-user-select: none;
+  transition: background-color 140ms ease, box-shadow 140ms ease;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+
+.matn-block-editor::selection,
+.matn-block-editor *::selection {
+  background: transparent;
+}
+
+.matn-block-strong strong {
+  color: #f5f5f5;
+  font-weight: 700;
+}
+
+.matn-block-strong em {
+  font-style: italic;
+  color: #dcdcdc;
+}
+
+/* Minimal dark scrollbar */
+.matn-scroll::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+.matn-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.matn-scroll::-webkit-scrollbar-thumb {
+  background: #303030;
+  border-radius: 999px;
+}
+
+.matn-scroll::-webkit-scrollbar-thumb:hover {
+  background: #444444;
+}
+
+.matn-tabs-scroll::-webkit-scrollbar {
+  height: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .matn-block-editor {
+    transition: none;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Merged chatchat utilities */
+:root {
+  --app-font-scale: 1;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.prose-scale {
+  font-size: calc(0.9375rem * var(--app-font-scale, 1));
+  line-height: 1.65;
+}
+
+.rtl-auto {
+  unicode-bidi: plaintext;
+  text-align: start;
+}
+
+.quiet-breath {
+  font-size: 0.9rem;
+  color: #a3a3a3;
+  animation: quiet-breath-pulse 2.2s ease-in-out infinite;
+}
+
+@keyframes quiet-breath-pulse {
+  0%, 100% {
+    opacity: 0.32;
+  }
+  50% {
+    opacity: 0.92;
+  }
+}
+
+/* Subtle scrollbar for chat & sidebar panels */
+.chat-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.chat-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.chat-scroll::-webkit-scrollbar-thumb {
+  background: rgba(163, 163, 163, 0.22);
+  border-radius: 9999px;
+}
+
+.chat-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(163, 163, 163, 0.38);
+}
+
+
+input[type="checkbox"],
+input[type="radio"] {
+  accent-color: #171717;
+}
+.dark input[type="checkbox"],
+.dark input[type="radio"] {
+  accent-color: #e5e5e5;
+}
